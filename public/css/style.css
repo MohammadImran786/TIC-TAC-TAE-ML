@@ -1,0 +1,70 @@
+body{
+    text-align:center;
+    font-family:Arial, sans-serif;
+}
+
+.board{
+    width:300px;
+    margin:20px auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:5px;
+}
+
+.cell{
+    width:95px;
+    height:95px;
+
+    border:2px solid black;
+    border-radius:15%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:40px;
+    cursor:pointer;
+}
+
+.cell:hover{
+    background-color:#dedde2;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 30px;
+
+    background:#222;
+    color:white;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav-links a:hover{
+    color:#00ff99;
+}
